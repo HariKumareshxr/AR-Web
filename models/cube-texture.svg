@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Cube Texture Map -->
+  
+  <!-- Front Face -->
+  <rect x="128" y="128" width="256" height="256" fill="#4285F4" stroke="#000" stroke-width="2"/>
+  <text x="256" y="256" text-anchor="middle" font-family="Arial" font-size="32" fill="white">Front</text>
+  
+  <!-- Back Face -->
+  <rect x="128" y="384" width="256" height="128" fill="#34A853" stroke="#000" stroke-width="2"/>
+  <text x="256" y="448" text-anchor="middle" font-family="Arial" font-size="24" fill="white">Back</text>
+  
+  <!-- Top Face -->
+  <rect x="128" y="0" width="256" height="128" fill="#FBBC05" stroke="#000" stroke-width="2"/>
+  <text x="256" y="64" text-anchor="middle" font-family="Arial" font-size="24" fill="white">Top</text>
+  
+  <!-- Bottom Face -->
+  <rect x="384" y="128" width="128" height="256" fill="#EA4335" stroke="#000" stroke-width="2"/>
+  <text x="448" y="256" text-anchor="middle" font-family="Arial" font-size="24" fill="white" transform="rotate(90, 448, 256)">Right</text>
+  
+  <!-- Left Face -->
+  <rect x="0" y="128" width="128" height="256" fill="#673AB7" stroke="#000" stroke-width="2"/>
+  <text x="64" y="256" text-anchor="middle" font-family="Arial" font-size="24" fill="white" transform="rotate(-90, 64, 256)">Left</text>
+  
+  <!-- Right Face -->
+  <rect x="128" y="384" width="256" height="128" fill="#FF6D00" stroke="#000" stroke-width="2"/>
+  <text x="256" y="448" text-anchor="middle" font-family="Arial" font-size="24" fill="white">Bottom</text>
+</svg>
