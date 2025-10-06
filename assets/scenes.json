@@ -1,0 +1,78 @@
+{
+    "settings": {
+        "interaction_type": "interactive",
+        "idle_time": 5000,
+        "gaze_time": 3000,
+        "transition_speed": 1.5,
+        "default_language": "en"
+    },
+    "languages": {
+        "en": "English",
+        "es": "Español"
+    },
+    "scenes": [
+        {
+            "id": "scene-1",
+            "name": "Living Room",
+            "pois": [
+                {
+                    "id": "poi-1",
+                    "position": { "x": 0, "y": 1.6, "z": 5 },
+                    "info": {
+                        "en": {
+                            "title": "Welcome",
+                            "text": "This is the starting point of the tour. Look at the blue cylinders to teleport.",
+                            "audio": "assets/audio/en/welcome.mp3"
+                        },
+                        "es": {
+                            "title": "Bienvenido",
+                            "text": "Este es el punto de partida del recorrido. Mira los cilindros azules para teletransportarte.",
+                            "audio": "assets/audio/es/welcome.mp3"
+                        }
+                    },
+                    "image": "assets/images/living_room.jpg"
+                },
+                {
+                    "id": "poi-2",
+                    "position": { "x": 5, "y": 1.6, "z": 0 },
+                    "info": {
+                        "en": {
+                            "title": "Fireplace",
+                            "text": "A cozy fireplace to warm up the room.",
+                            "audio": "assets/audio/en/fireplace.mp3"
+                        },
+                        "es": {
+                            "title": "Chimenea",
+                            "text": "Una acogedora chimenea para calentar la habitación.",
+                            "audio": "assets/audio/es/fireplace.mp3"
+                        }
+                    },
+                    "image": "assets/images/fireplace.jpg"
+                }
+            ]
+        },
+        {
+            "id": "scene-2",
+            "name": "Kitchen",
+            "pois": [
+                {
+                    "id": "poi-3",
+                    "position": { "x": 10, "y": 1.6, "z": 5 },
+                    "info": {
+                        "en": {
+                            "title": "Modern Kitchen",
+                            "text": "A fully equipped kitchen with modern appliances.",
+                            "audio": "assets/audio/en/kitchen.mp3"
+                        },
+                        "es": {
+                            "title": "Cocina Moderna",
+                            "text": "Una cocina totalmente equipada con electrodomésticos modernos.",
+                            "audio": "assets/audio/es/kitchen.mp3"
+                        }
+                    },
+                    "image": "assets/images/kitchen.jpg"
+                }
+            ]
+        }
+    ]
+}

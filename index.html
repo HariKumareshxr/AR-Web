@@ -1,68 +1,20 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>Web AR Experience</title>
-    <!-- A-Frame and AR.js libraries -->
-    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
-    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
-    <!-- GLTF loader for 3D models -->
-    <script src="https://raw.githack.com/donmccurdy/aframe-extras/master/dist/aframe-extras.loaders.min.js"></script>
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebXR Walkthrough</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body style="margin: 0; overflow: hidden;">
-    <!-- AR Scene -->
-    <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false; detectionMode: mono_and_matrix; matrixCodeType: 3x3;" renderer="logarithmicDepthBuffer: true;" vr-mode-ui="enabled: false">
-        <!-- Assets preloading -->
-        <a-assets>
-            <img id="cube-texture" src="models/cube-texture.svg">
-        </a-assets>
-        
-        <!-- Hiro Marker -->
-        <a-marker preset="hiro" id="hiro-marker" emitevents="true">
-            <!-- 3D Model to display when marker is detected -->
-            <a-box position="0 0.5 0" 
-                   material="src: #cube-texture" 
-                   animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
-            </a-box>
-        </a-marker>
-        
-        <!-- Custom Marker -->
-        <a-marker type="pattern" url="marker.patt" id="custom-marker" emitevents="true">
-            <a-sphere position="0 0.5 0" 
-                     radius="0.5" 
-                     material="color: blue; opacity: 0.8" 
-                     animation="property: position; to: 0 1 0; dir: alternate; dur: 2000; loop: true; easing: easeInOutQuad">
-            </a-sphere>
-        </a-marker>
-        
-        <!-- Barcode Marker -->
-        <a-marker type="barcode" value="1" id="barcode-marker" emitevents="true">
-            <a-cylinder position="0 0.5 0" 
-                       radius="0.5" 
-                       height="1" 
-                       material="color: green; opacity: 0.8" 
-                       animation="property: rotation; to: 0 360 0; loop: true; dur: 5000; easing: linear">
-            </a-cylinder>
-        </a-marker>
-        
-        <!-- Camera -->
-        <a-entity camera></a-entity>
-    </a-scene>
-    
-    <!-- UI Overlay -->
-    <div class="ui-container">
-        <div class="instructions">
-            <h2>AR Experience</h2>
-            <p>Point your camera at the marker to see the AR content</p>
-            <p id="marker-status">No marker detected</p>
-            <button id="toggleModel">Toggle Model</button>
-            <button id="switchModel">Switch Model</button>
-        </div>
-    </div>
-    
-    <!-- Custom Scripts -->
-    <script src="app.js"></script>
+<body>
+    <div id="fade-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: black; opacity: 0; z-index: 9999; pointer-events: none;"></div>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.module.js"
+            }
+        }
+    </script>
+    <script type="module" src="js/app.js"></script>
 </body>
 </html>
